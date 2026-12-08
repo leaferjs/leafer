@@ -18,6 +18,8 @@ export const LeafBounds: ILeafBoundsModule = {
         const { __layout, __world } = this
         toOuterOf(__layout.renderBounds, __world, __world)
 
+        if (this.destroyed) return // 防止销毁后仍继续触发事件
+
         if (this.__hasComplex) LeafHelper.checkComplex(this) // 必须在重置resize之前执行
 
         if (__layout.resized) {
