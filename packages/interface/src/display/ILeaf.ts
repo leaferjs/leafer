@@ -134,6 +134,7 @@ export type IBlendMode =
     | 'destination-in'
     | 'destination-out'
     | 'destination-atop'
+    | 'lighter'
     | 'xor'
     | 'copy'
 
