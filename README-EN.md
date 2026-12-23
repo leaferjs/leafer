@@ -1,103 +1,96 @@
-English | [简体中文](./README.md)
+<div align="right">
+
+English | [中文](./README.md)
+
+</div>
 
 <br/>
 
-# LeaferJS: An Easy-to-Use Canvas Engine
-
-Build interactive, editable graphics apps with ease — The Infinite Canvas Engine for the AI Era
-
-[Everyone can create with AI Skills](https://www.leaferjs.com/ai/)
-
-Official Website: [leaferjs.com](https://www.leaferjs.com)
-
-Open Forest: [leafer.pro](https://www.leafer.pro)
-
-**👉 A Canvas engine that can handle 1 million graphics in the browser**  
-**👉 A Canvas core capable of building Figma-level editors**
-
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=bJ6fHMQdATs" target="_blank">
-    <img src="https://www.leaferjs.com/image/video/leaferjs-en.jpg" />
+  <a href="https://www.leaferjs.com" target="_blank">
+    <img src="https://www.leaferjs.com/svg/logo/mascot-logo.svg?d=1222" width=600 alt="LeaferJS" />
   </a>
-</p>
-<p align="center">
-<b>Extreme Performance · Ultra-Low Memory · DOM-like API · Graphic Editing · Cross-Platform · Zero Dependencies · Lightweight (70KB min+gzip)</b>
 </p>
 
 <div align="center">
 
-[![NPM Downloads](https://img.shields.io/npm/dm/@leafer-ui/draw?style=flat-square&color=32cd79)](https://www.npmjs.com/package/@leafer-ui/draw)
 [![GitHub Stars](https://img.shields.io/github/stars/leaferjs/leafer-ui?style=flat-square&label=Stars&color=ffd700)](https://github.com/leaferjs/leafer-ui/stargazers)
+[![NPM Downloads](https://img.shields.io/npm/dm/@leafer-ui/draw?style=flat-square&color=32cd79)](https://www.npmjs.com/package/@leafer-ui/draw)
 [![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
 [![GitHub License](https://img.shields.io/github/license/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/blob/main/LICENSE)
 
+[![Twitter Follow](https://img.shields.io/twitter/follow/LeaferJS?label=LeaferJS&style=social)](https://x.com/LeaferJS)
+[![YouTube Channel](https://img.shields.io/badge/Subscribe_@leaferjs--white?logo=youtube&style=social)](https://www.youtube.com/@leaferjs)
+[![Discord Community](https://img.shields.io/badge/Join_Discord--white?logo=discord&style=social)](https://discord.com/channels/1125797853831381012/1125797853831381015)
+
 </div>
 
-## 🧐 Why Choose LeaferJS?
+<div align="center">
 
-In Web graphics development, developers often face a trade-off between **performance and usability**.
+[LeaferJS Website](https://www.leaferjs.com) | [Leafer Forest](https://www.leafer.pro) | [Docs](https://www.leaferjs.com/ui/guide/) | [Examples](https://www.leaferjs.com/examples/) | [Blog](https://www.leaferjs.com/#blog) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
 
-**LeaferJS aims to eliminate this compromise.** Rebuilt from the ground up, it not only pushes the limits of Web rendering and interaction performance, but also pursues ultimate simplicity in developer experience. It is a standardized engine designed for productivity tools handling **large-scale, high-density, and massive-layer graphics**.
+</div>
 
-## 🏗️ Why an Infinite Canvas Engine for the AI Era?
+<div align="center">
 
-With the explosion of AI-generated content, the challenge for graphics engines has shifted from **“how to render”** to **“how to organize and refine”**:
+<b>An easy-to-use Canvas engine for building interactive and editable graphics applications</b>
 
-- **⚡ Extreme Capacity:** Handles millions of interactive layers smoothly, perfectly accommodating massive AI-generated fragments.
-- **🤖 Semantic Editing:** A structured scene tree allows AI to manipulate graphics like the DOM, enabling true AI collaborative workflows.
-- **🛠️ Native Editor:** Built-in Editor plugin enables one-click access to industrial-grade editing features such as rotation, scaling, and multi-selection for AI-generated content.
+</div>
 
-[Skills](https://www.leaferjs.com/ai/#start) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+<div align="center">
 
-## 🎨 Use Cases
+Free & Open Source · 5+ Years of R&D · Hundreds of Thousands of Developers · 1M Interactive Objects
 
-With its extreme performance and standardized capabilities, LeaferJS is an ideal foundation for:
+</div>
 
-- 🤖 **AI Applications:** AI video creation canvases (short dramas and animated comics), AI infinite canvases, AI design tools, and generative UI interactions.
-- 🛠️ **Productivity Tools:** Graphic editors, online design platforms (Figma/Canva-like), whiteboards, low-code engines.
-- 📊 **Industrial Visualization:** Large-scale node systems, flowcharts, asset monitoring, massive topology diagrams.
-- 🎬 **Digital Content Generation:** Batch image/poster generation, short video frame rendering (Node.js), interactive H5.
-- 🎮 **Interactive Applications:** Lightweight games, brand interactive apps, high-frequency data dashboards.
+<br/>
 
-## 🔥 Performance
+# LeaferJS
 
-LeaferJS raises the performance ceiling of Web graphics by approximately **10×**, enabling the near-instant creation of millions of graphical elements.
+LeaferJS (Leafer for short) is a free, open-source, high-performance, easy-to-use Canvas engine that creates millions of graphical objects in seconds, making it easy to build interactive, editable graphics applications. It is designed for AI infinite canvases, AI design tools, AI video creation (short-form dramas and animated comics), graphics editing, casual games, interactive applications, industrial visualization, and more.
 
-| Test (1M Interactive Rectangles) | Traditional Canvas Libraries | **LeaferJS** | Improvement       |
-| :------------------------------- | :--------------------------- | :----------- | :---------------- |
-| **Initial Render Time**          | ~9–15 seconds                | **1.28s**    | **~8x faster 🎉** |
-| **Memory Usage**                 | ~2-4GB (may crash browser)   | **320MB**    | **~8x lower**     |
-| **Drag FPS (single element)**    | 0–4 FPS                      | **60 FPS**   | **~15x faster**   |
+[With AI Skills, anyone can create](https://www.leaferjs.com/ai/)
 
-Test environment: 2K laptop screen / Chrome V143.0. Results are for reference only; actual performance depends on hardware.
+[After five years of development and refinement, LeaferJS is now mature and stable.](https://www.leaferjs.com/ui/blog/2026-12-04.html) Our next focus is on growing adoption and expanding use cases. We welcome everyone to be part of this journey.
 
-[Performance Details](https://www.leaferjs.com/#performance) | [Benchmark](https://benchmark.leaferjs.com/leafer/)
+## 📽️ Million-Object Interaction and Editing (Video)
 
-## ⚡️ Core Capabilities
+👉 A Canvas engine that can handle **1 million graphical objects** in the browser  
+👉 A Canvas foundation for building **Figma-class editors**
 
-- **🎨 Powerful Graphics System:** Complete scene tree supporting vector graphics, SVG paths, and pixel operations.
-- **🧠 Ultra-Fast Interaction:** Native support for drag, zoom, multi-touch, and millisecond-level hit testing.
-- **🛠️ Built-in Editor Support:** Integrated **Editor plugin** enabling **scale, rotate, move, multi-select** with one click.
-- **🧩 Modern Layout Engine:** Rare native **Flexbox layout** support in a Canvas engine — as natural as writing HTML.
-- **🎬 State-Driven Animation:** Built-in high-performance transitions and path animations for smooth dynamic interactions.
-- **🌍 Cross-Platform:** One codebase runs seamlessly on Web, Node.js, WeChat Mini Programs, and mobile H5.
+▶ [YouTube (English)](https://www.youtube.com/watch?v=bJ6fHMQdATs) · [Bilibili (Chinese)](https://www.bilibili.com/video/BV1E56vBwEiB)
 
-[Full Feature List](https://www.leaferjs.com/#different) | [Live Examples](https://www.leaferjs.com/examples/)
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
+    <img src="https://www.leaferjs.com/image/video/leaferjs-en.jpg" alt="LeaferJS video introduction" />
+  </a>
+</p>
+<p align="center">
+<b>Exceptional performance · Ultra-low memory usage · DOM-like API · Graphics editing · Cross-platform · Zero dependencies · Lightweight core (70 KB min+gzip)</b>
+</p>
+
+## 🪄 The Infinite Canvas Engine for the AI Era
+
+Easily build creative infinite canvas products like Lovart, LibTV, and TapNow.
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
+    <img src="https://www.leaferjs.com/svg/leaferjs-en.svg?d=1223" alt="LeaferJS roadmap" />
+  </a>
+</p>
+
+Leafer is dedicated to advancing 2D engine technology and building toward a 3D future. Our vision is to create a simple, open, modern standard for UI graphics, enabling developers to rapidly build visual tools for the AI era, from websites and applications to design tools, canvases, games, and animations. We hope to inspire new technologies and applications, empowering everyone to use AI to create professional software tailored to their own needs.
 
 ## 🛠️ Quick Start
 
 ```sh
 npm install leafer-ui
-
-# When using plugins, it is recommended to install core packages together
-# to avoid version mismatch issues
-npm install leafer-ui @leafer-ui/core @leafer-ui/draw
 ```
 
 ```ts
 import { Leafer, Rect } from 'leafer-ui'
 
-// Create an interactive app that adapts to the window
+// Create an interactive application that adapts to the window size
 const leafer = new Leafer({ view: window })
 
 // Create a draggable rectangle
@@ -113,70 +106,211 @@ const rect = new Rect({
 leafer.add(rect)
 ```
 
-[Run Online Example](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [Editor Example](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
+[Run the example online](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [Graphics editing example](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts) | [Documentation](https://www.leaferjs.com/ui/guide/)
 
-## 💼 Enterprise Support
+## 🎨 Use Cases
 
-There is a significant gap between “an engine” and “a mature product.” To ensure long-term maintenance of the open-source engine and help enterprises overcome complex development challenges, we’ve built a transparent and sustainable ecosystem:
+LeaferJS provides high-performance, extensible graphics interaction and editing capabilities for a wide range of applications:
 
-- **LeaferJS is Permanently Open Source (MIT):** The core features and essential plugins will always remain open source and freely available, meeting the needs of the vast majority of projects. Developers can rely on a secure, controllable, and sustainable technology choice without worrying that core capabilities will become commercially restricted.
-- **PxGrow Provides Optional Commercial Plugins:** Focused on solving complex challenges in **industrial-grade applications**, including a professional design editor suite and high-performance solutions for specialized scenarios, helping enterprises save months or even years of development effort.
-- **A Virtuous Cycle with a Long-Term Vision:** Developers benefit from open source, enterprises gain efficiency through commercial capabilities, and commercial support continuously drives the growth and innovation of LeaferJS—creating an open, transparent, and sustainable ecosystem.
+- 🤖 **AI applications:** AI video creation canvases (short-form dramas and animated comics), AI infinite canvases, AI design tools, and interactive generative UIs.
+- 🛠️ **Productivity tools:** Graphics editors, online design platforms (like Figma and Canva), whiteboards, and low-code engines.
+- 📊 **Industrial visualization:** Power system visualization with tens of thousands of nodes, flowcharts, asset monitoring, and large-scale topology diagrams.
+- 🎬 **Digital content generation:** Batch image and poster generation, video frame rendering in Node.js, and interactive HTML5 experiences.
+- 🎮 **Interactive applications:** Casual games, interactive brand experiences, and highly interactive large-screen data dashboards.
 
-## LeaferJS Repository Overview
+## 🔥 Performance (Graphics Interaction and Editing)
 
-| Repository    | Description                      | Link                                            |
-| :------------ | :------------------------------- | :---------------------------------------------- |
-| **LeaferJS**  | Main integration repo (runnable) | [GitHub](https://github.com/leaferjs/LeaferJS)  |
-| **leafer**    | Core engine                      | [GitHub](https://github.com/leaferjs/leafer)    |
-| **leafer-ui** | UI layer                         | [GitHub](https://github.com/leaferjs/leafer-ui) |
-| **leafer-in** | Official plugins                 | [GitHub](https://github.com/leaferjs/leafer-in) |
-| **leafer-x**  | Community plugins showcase       | [GitHub](https://github.com/leaferjs/leafer-x)  |
-| **test**      | Automated testing                | [GitHub](https://github.com/leaferjs/test)      |
-| **code**      | Example code                     | [GitHub](https://github.com/leaferjs/code)      |
-| **docs**      | Documentation                    | [GitHub](https://github.com/leaferjs/docs)      |
-| **leafer-ai** | Skills                           | [GitHub](https://github.com/leaferjs/leafer-ai) |
+LeaferJS raises the performance ceiling for million-object graphics interaction and editing on the web by roughly an order of magnitude.
 
-## 🌟 Five Years of Dedication, Staying True to Our Vision
+<p align="center">
+  <a href="https://www.leaferjs.com/#performance" target="_blank">
+    <img src="https://www.leaferjs.com/image/performance.jpg?d=1222" alt="LeaferJS performance comparison" />
+  </a>
+</p>
 
-LeaferJS [started in 2021](https://www.leaferjs.com/ui/blog/2023-06-28.html) and is an original open-source graphics engine that has been continuously developed and refined for over five years. We are committed to standardizing the foundations of graphics systems, allowing developers to focus on product creativity rather than underlying implementations.
+Create **1 million interactive rectangles** in just **1.28 seconds**, using only **320 MB** of memory, while maintaining **60 FPS** when dragging an individual object.
 
-**If you support original innovation, please give us a Star!**
+### Benchmark: 1 Million Interactive Rectangles
 
-<div style="display:flex; gap: 12px">
-<a target="_blank" href="https://github.com/leaferjs/leafer-ui" aria-label="github" rel="noopener">
-  <img width="120" title="github" src="https://img.shields.io/github/stars/leaferjs/ui?style=social" />
+| Framework / Technology | Creation Time ↓ | Memory Usage ↓ | Single-Object Drag FPS ↑ |
+| :--------------------- | --------------: | -------------: | -----------------------: |
+| **🌿 LeaferJS**        |      **1.28 s** |    **0.32 GB** |               **60 FPS** |
+| SVG                    |          5.83 s |        2.67 GB |                    4 FPS |
+| HTML                   |          9.45 s |        2.24 GB |                    1 FPS |
+| PixiJS                 |          9.91 s |        3.17 GB |                    1 FPS |
+| Konva.js               |         15.93 s |        4.46 GB |                    0 FPS |
+| Fabric.js              |         41.33 s |        8.17 GB |                    0 FPS |
+
+Test environment: laptop with a 2K display / Chrome 143.0. Results are for reference only; actual performance depends on hardware.
+
+[Full performance comparison](https://www.leaferjs.com/#performance) | [Run the benchmark](https://benchmark.leaferjs.com/leafer/) | [LeaferJS WebGPU Proposal: Toward Real-Time Rendering and Editing of 10 Million Objects!](https://www.leaferjs.com/ui/blog/2026-12-02.html)
+
+## ⚡ Core Features
+
+With its core engine and rich plugin ecosystem, LeaferJS provides a complete set of graphics rendering, interaction, and editing capabilities. It simplifies complex graphics development, giving you more time to focus on your product and creative ideas.
+
+- **🌿 Easy to use:** DOM-like APIs, CSS-style properties, and comprehensive TypeScript support make graphics development feel as natural as web development.
+- **🚀 High-performance rendering:** Incremental layout and rendering, layered rendering, and a low-memory architecture support million-object interaction and editing.
+- **🖼️ Infinite canvas:** Viewport panning and zooming, view focusing, scrollbars, fixed-size objects and stroke widths, and connectors for building infinite canvases and node-based workflows.
+- **🛠️ Graphics editing:** Multi-selection, marquee selection, moving, scaling, rotating, skewing, grouping, locking, layer management, text editing, and custom editing tools.
+- **🎨 Graphics drawing:** Vector shapes, SVG paths, freehand drawing, multiple fills and strokes, gradients, inner and outer shadows, filters, masking, clipping, and erasing.
+- **🧠 Unified interaction system:** Event capturing, bubbling and pass-through, pixel-perfect hit testing, drag and drop, cursors, and pan, zoom, and rotation gestures.
+- **📐 Modern UI layout:** Flexbox-like automatic layout, edge-based layout, anchor-based layout, nested containers, and text layout.
+- **🎬 Animation and states:** CSS-style interaction states, transitions, keyframe animations, path animations, sprite animations, and custom states.
+- **📄 Data and format conversion:** Structured JSON data, JSON and SVG import/export, and high-resolution image export at multiple pixel ratios.
+- **🌍 Cross-platform:** A unified core API for the Web, Web Workers, Node.js, and WeChat Mini Programs.
+- **🧩 Flexible extensibility:** Modular architecture, pluggable rendering backends, custom elements, plugins, editing tools, and a rich ecosystem of official and community plugins.
+
+[Full feature list](https://www.leaferjs.com/#different) | [Try the live examples](https://www.leaferjs.com/examples/)
+
+## 🤖 With AI, Anyone Can Create
+
+LeaferJS combines an intuitive API, structured graphics data, and comprehensive editing capabilities, making it easy for AI to create, understand, and edit graphics applications.
+
+- **🚀 High-performance canvas:** Efficiently handles large amounts of AI-generated graphical content.
+- **🧩 Structured graphics:** Enables AI to create and edit graphics just as it would manipulate the DOM.
+- **🛠️ Professional editing:** AI-generated content remains interactive, editable, and ready for further refinement.
+- **✨ AI development support:** Skills, MCP, and AI-powered documentation Q&A help AI understand and use LeaferJS more accurately.
+
+Whether you're a professional developer or a creator with no coding experience, AI and LeaferJS can help you turn your ideas into real, usable products.
+
+[AI development guide](https://www.leaferjs.com/ai/) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+
+## 🌈 Showcase
+
+Here are some projects shared by creators in [Leafer Forest](https://www.leafer.pro), many of which were built with the help of AI:
+
+<p align="center">
+  <a href="https://www.leafer.pro" target="_blank">
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg?d=122216" alt="Leafer Forest community projects" />
+  </a>
+
+  <a href="https://www.leafer.pro" target="_blank">
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/4.jpg?d=1222" alt="Leafer Forest community projects" />
+  </a>
+</p>
+
+Leafer is not just for bringing fun creative ideas to life. It also powers more complex, professional [software products](https://www.leaferjs.com/#excellent-product):
+
+<p align="center">
+  <a href="https://www.leaferjs.com/#excellent-product" target="_blank">
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/2.jpg?d=1222" alt="Professional software built with LeaferJS" />
+  </a>
+</p>
+
+We want every project built with LeaferJS to have a chance to be seen by more people. Share your work and help our open-source forest grow.
+
+[Explore Leafer Forest](https://www.leafer.pro) | [Submit your project](https://www.leafer.pro/author/apply/)
+
+## 📦 Project Architecture
+
+LeaferJS uses a modular, cross-platform architecture designed for multiple use cases. It decouples the core engine, UI layer, application-specific capabilities, and platform implementations, allowing flexible composition and extension as needed.
+
+### Application-Specific Packages
+
+Built on a unified core engine, LeaferJS offers different combinations of capabilities for different use cases. Developers can easily build a wide range of graphics applications or assemble their own solutions using plugins.
+
+| Package                                                        | Focus                                         | Typical Use Cases                                              |
+| :------------------------------------------------------------- | :-------------------------------------------- | :------------------------------------------------------------- |
+| **[leafer-draw](https://github.com/leaferjs/leafer-draw)**     | Lightweight graphics rendering                | Posters, illustrations, charts, animation playback             |
+| **[leafer-ui](https://github.com/leaferjs/leafer-ui)**         | Graphics rendering and interaction            | Interactive applications, industrial visualization, visual UIs |
+| **[leafer-editor](https://github.com/leaferjs/leafer-editor)** | Professional graphics interaction and editing | AI infinite canvases, design tools, whiteboards, flowcharts    |
+| **[leafer-game](https://github.com/leaferjs/leafer-game)**     | Game and animation interaction                | Casual games, interactive entertainment, creative animations   |
+
+### Multi-Repository Architecture
+
+LeaferJS is developed across multiple repositories, each with clearly defined responsibilities for independent development, testing, maintenance, and extension.
+
+| Repository                                             | Description                                                                            |
+| :----------------------------------------------------- | :------------------------------------------------------------------------------------- |
+| **[LeaferJS](https://github.com/leaferjs/LeaferJS)**   | Main integration repository for local development, running examples, and custom builds |
+| **[leafer](https://github.com/leaferjs/leafer)**       | Core engine providing low-level graphics capabilities                                  |
+| **[leafer-ui](https://github.com/leaferjs/leafer-ui)** | UI layer providing graphics rendering and interaction                                  |
+| **[leafer-in](https://github.com/leaferjs/leafer-in)** | Official plugins for extended capabilities                                             |
+| **[leafer-x](https://github.com/leaferjs/leafer-x)**   | Community plugin submissions and showcase                                              |
+| **[test](https://github.com/leaferjs/test)**           | Automated tests                                                                        |
+| **[code](https://github.com/leaferjs/code)**           | Example code                                                                           |
+| **[docs](https://github.com/leaferjs/docs)**           | Online documentation                                                                   |
+| **[leafer-ai](https://github.com/leaferjs/leafer-ai)** | AI Skills                                                                              |
+
+[Explore the LeaferJS architecture](https://www.leaferjs.com/ui/blog/2026-12-10.html)
+
+## 🌟 Born from Passion, Still Growing
+
+**LeaferJS was built with passion by someone who refused to give up in the face of adversity.**
+
+[Started in 2021](https://www.leaferjs.com/ui/blog/2023-06-28.html), LeaferJS is an original open-source graphics engine shaped by more than five years of continuous development and refinement. We are committed to standardizing the foundations of graphics systems so developers can focus on their products and ideas rather than low-level implementation details.
+
+**Stories from the journey:**
+
+- [Conference Talk: Five Years as a Solo Founder, from Open Source to Serving Major Enterprises](https://www.leaferjs.com/ui/blog/2026-12-15.html)
+- [Conference Talk: How I Found Paying Customers as a Solo Founder](https://www.leaferjs.com/ui/blog/2026-11-24.html)
+- [Five Years of Open Source: Creating ¥20 Million in Value While Falling ¥800,000 into Debt](https://www.leaferjs.com/ui/blog/2026-03-26.html)
+- [PxGrow: One Person, Five Years of Persistence, from Open Source to Profitability](https://www.leaferjs.com/ui/blog/2025-10-31.html)
+- [♫ Blooming Against All Odds: The Story of an Independent Developer](https://www.leaferjs.com/ui/blog/2024-04-08.html)
+
+Every bit of support, feedback, and participation helps LeaferJS keep growing.
+
+- 🌟 **Star the repository:** Help more developers discover LeaferJS.
+- 🐞 **Share feedback:** Every issue is an opportunity to improve.
+- 🤝 **[Join the community](https://www.leaferjs.com/#contact):** Explore web graphics technology alongside fellow developers.
+
+**If you like LeaferJS, give us a star on GitHub!**
+
+<div>
+<a target="_blank" href="https://github.com/leaferjs/leafer-ui" aria-label="github"  rel="noopener">
+  <img width="120" title="github" src="https://img.shields.io/github/stars/leaferjs/leafer-ui?style=social" />
 </a>
 </div>
 
-- 🌟 **Star the Repository:** Your recognition means a lot to us.
-- 🐞 **Submit Feedback:** Every issue is an opportunity for us to improve.
-- 🤝 **Join the Community:** Explore the limits of Web graphics technology with fellow developers.
+## 💼 Enterprise Support
 
-## Contributing
+We want every developer to have free access to excellent graphics technology, while helping businesses with more demanding requirements build professional graphics products faster.
 
-When you use LeaferJS, you become part of this vibrant community — stepping into a growing “tech castle.” Only through collective participation can it truly flourish.
+- **LeaferJS will always be open source (MIT):** The core engine and open-source plugins will remain free, open source, and available for commercial use, with no restrictions on the scale of individual or enterprise use. They can be used independently to build complete graphics applications, giving developers a secure, controllable, and sustainable technology choice.
+- **[PxGrow SDK](https://www.pxgrow.com/) offers optional commercial extensions:** Designed to solve complex challenges in enterprise graphics applications, including professional graphics editing toolkits and high-performance solutions for specialized use cases. PxGrow helps businesses reduce development costs and technical risks while accelerating product development.
 
-[Code of Conduct](https://github.com/leaferjs/leafer-ui/blob/main/contributor/CODE_OF_CONDUCT.md)
+**LeaferJS does not depend on any commercial plugins. Developers are free to choose extensions based on their actual needs.**
 
-[Commit Convention](https://github.com/leaferjs/leafer-ui/blob/main/contributor/COMMIT_CONVENTION.md)
+Every bit of support for PxGrow helps sustain the growth of the LeaferJS open-source ecosystem, bringing excellent graphics technology to more people.
 
-[How to Ask Questions the Smart Way](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/main/README-zh_CN.md#%E6%8F%90%E9%97%AE%E7%9A%84%E6%99%BA%E6%85%A7)
+## 📬 Get in Touch
 
-## Thanks to Our Contributors
+We welcome technical discussions, creative ideas, and opportunities to explore what's possible with graphics technology together.
 
-[Every creator who has participated in the Open Source Forest](https://www.leafer.pro/#creator)
+- **Technical discussions:** [Join the community](https://www.leaferjs.com/#contact)
+- **Bug reports and feedback:** [GitHub Issues](https://github.com/leaferjs/leafer-ui/issues)
+- **Share your work:** [Leafer Forest](https://www.leafer.pro)
+- **Email:** [leaferjs@163.com](mailto:leaferjs@163.com)
 
-[Every community member who has contributed code](https://github.com/leaferjs/leafer-ui/graphs/contributors)
+## 📝 Latest Blog Posts
 
-[Early community members who helped build the ecosystem](https://www.leaferjs.com/ui/contribute/)
+- [Inside LeaferJS: How a Professional Graphics Engine Is Designed](https://www.leaferjs.com/ui/blog/2026-12-10.html)
+- [LeaferJS: Five Years of Refinement, Mature and Stable — Start Creating with WorkBuddy](https://www.leaferjs.com/ui/blog/2026-12-04.html)
+- [LeaferJS WebGPU Proposal: Toward Real-Time Rendering and Editing of 10 Million Objects!](https://www.leaferjs.com/ui/blog/2026-12-02.html)
+- [More blog posts](https://www.leaferjs.com/#blog)
 
-## Thanks to Our Sponsors
+## 🤝 Contributing
 
-[Every user who has supported us through sponsorship](https://www.leaferjs.com/#footer-sponsor)
+The moment you start using LeaferJS, you become part of this open-source forest.
 
-## License
+Whether you share a project, report an issue, or contribute code, every contribution makes LeaferJS better. We look forward to growing this open-source forest together.
 
-MIT License — free to use, including for commercial applications.
+- [Submit your project](https://www.leafer.pro/author/apply/)
+- [Commit conventions](https://github.com/leaferjs/leafer-ui/blob/main/contributor/COMMIT_CONVENTION.md)
+- [Code of conduct](https://github.com/leaferjs/leafer-ui/blob/main/contributor/CODE_OF_CONDUCT.md)
+
+## ❤️ Acknowledgments
+
+Thank you to everyone who has helped build the LeaferJS open-source ecosystem. You are the reason this forest keeps growing.
+
+- [Every creator in Leafer Forest](https://www.leafer.pro/#creator)
+- [Every sponsor who has supported us](https://www.leaferjs.com/#footer-sponsor)
+- [Every community member who has contributed code](https://github.com/leaferjs/leafer-ui/graphs/contributors)
+- [Early contributors to the ecosystem](https://www.leaferjs.com/ui/contribute/)
+
+## 📄 License
+
+Released under the MIT License. Free to use, including for commercial purposes.
 
 Copyright © 2023-present Chao (Leafer) Wan
