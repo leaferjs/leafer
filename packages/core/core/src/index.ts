@@ -22,7 +22,7 @@ export * from '@leafer/platform'
 
 export * from '@leafer/task'
 
-export const version = "2.3.6"
+export const version = "2.4.0"
 
 import { Plugin } from '@leafer/debug'
 

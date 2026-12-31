@@ -1,6 +1,6 @@
 {
   "name": "@leafer/image",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer/image",
   "author": "Chao (Leafer) Wan",
@@ -19,13 +19,13 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/task": "2.3.6",
-    "@leafer/file": "2.3.6",
-    "@leafer/data": "2.3.6",
-    "@leafer/math": "2.3.6",
-    "@leafer/platform": "2.3.6"
+    "@leafer/task": "2.4.0",
+    "@leafer/file": "2.4.0",
+    "@leafer/data": "2.4.0",
+    "@leafer/math": "2.4.0",
+    "@leafer/platform": "2.4.0"
   },
   "devDependencies": {
-     "@leafer/interface": "2.3.6"
+     "@leafer/interface": "2.4.0"
   }
 }

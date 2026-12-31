@@ -1,6 +1,6 @@
 {
   "name": "@leafer/web-core",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer/web-core",
   "author": "Chao (Leafer) Wan",
@@ -19,10 +19,10 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/core": "2.3.6",
-    "@leafer/canvas-web": "2.3.6",
-    "@leafer/image-web": "2.3.6",
-    "@leafer/partner": "2.3.6",
-    "@leafer/interface": "2.3.6"
+    "@leafer/core": "2.4.0",
+    "@leafer/canvas-web": "2.4.0",
+    "@leafer/image-web": "2.4.0",
+    "@leafer/partner": "2.4.0",
+    "@leafer/interface": "2.4.0"
   }
 }

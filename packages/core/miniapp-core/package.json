@@ -1,6 +1,6 @@
 {
   "name": "@leafer/miniapp-core",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer/miniapp-core",
   "author": "Chao (Leafer) Wan",
@@ -21,10 +21,10 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/core": "2.3.6",
-    "@leafer/canvas-miniapp": "2.3.6",
-    "@leafer/image-miniapp": "2.3.6",
-    "@leafer/partner": "2.3.6",
-    "@leafer/interface": "2.3.6"
+    "@leafer/core": "2.4.0",
+    "@leafer/canvas-miniapp": "2.4.0",
+    "@leafer/image-miniapp": "2.4.0",
+    "@leafer/partner": "2.4.0",
+    "@leafer/interface": "2.4.0"
   }
 }

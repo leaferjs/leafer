@@ -1,6 +1,6 @@
 {
   "name": "@leafer/task",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer/task",
   "author": "Chao (Leafer) Wan",
@@ -19,10 +19,10 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/math": "2.3.6",
-    "@leafer/debug": "2.3.6"
+    "@leafer/math": "2.4.0",
+    "@leafer/debug": "2.4.0"
   },
   "devDependencies": {
-     "@leafer/interface": "2.3.6"
+     "@leafer/interface": "2.4.0"
   }
 }

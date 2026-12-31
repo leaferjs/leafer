@@ -1,6 +1,6 @@
 {
   "name": "@leafer/image-node",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer/image-node",
   "author": "Chao (Leafer) Wan",
@@ -18,6 +18,6 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/core": "2.3.6"
+    "@leafer/core": "2.4.0"
   }
 }

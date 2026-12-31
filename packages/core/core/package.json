@@ -1,6 +1,6 @@
 {
   "name": "@leafer/core",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "description": "@leafer/core",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -25,29 +25,29 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/interface": "2.3.6"
+    "@leafer/interface": "2.4.0"
   },
   "_dependencies": {
-    "@leafer/canvas": "2.3.6",
-    "@leafer/image": "2.3.6",
+    "@leafer/canvas": "2.4.0",
+    "@leafer/image": "2.4.0",
 
-    "@leafer/data": "2.3.6",
-    "@leafer/debug": "2.3.6",
-    "@leafer/decorator": "2.3.6",
-    "@leafer/display": "2.3.6",
-    "@leafer/display-module": "2.3.6",
+    "@leafer/data": "2.4.0",
+    "@leafer/debug": "2.4.0",
+    "@leafer/decorator": "2.4.0",
+    "@leafer/display": "2.4.0",
+    "@leafer/display-module": "2.4.0",
 
-    "@leafer/event": "2.3.6",
+    "@leafer/event": "2.4.0",
 
-    "@leafer/file": "2.3.6",
-    "@leafer/helper": "2.3.6",
-    "@leafer/layout": "2.3.6",
-    "@leafer/list": "2.3.6",
-    "@leafer/math": "2.3.6",
+    "@leafer/file": "2.4.0",
+    "@leafer/helper": "2.4.0",
+    "@leafer/layout": "2.4.0",
+    "@leafer/list": "2.4.0",
+    "@leafer/math": "2.4.0",
 
-    "@leafer/path": "2.3.6",
-    "@leafer/platform": "2.3.6",
+    "@leafer/path": "2.4.0",
+    "@leafer/platform": "2.4.0",
 
-    "@leafer/task": "2.3.6"
+    "@leafer/task": "2.4.0"
   }
 }

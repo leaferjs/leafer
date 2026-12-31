@@ -1,6 +1,6 @@
 {
   "name": "@leafer/math",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer/math",
   "author": "Chao (Leafer) Wan",
@@ -19,7 +19,7 @@
     "leaferjs"
   ],
   "devDependencies": {
-     "@leafer/interface": "2.3.6",
-     "@leafer/data": "2.3.6"
+     "@leafer/interface": "2.4.0",
+     "@leafer/data": "2.4.0"
   }
 }
