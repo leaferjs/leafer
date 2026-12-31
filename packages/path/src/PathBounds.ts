@@ -26,7 +26,7 @@ export const PathBounds = {
     toTwoPointBounds(data: IPathCommandData, setPointBounds: ITwoPointBoundsData): void {
         if (!data || !data.length) return setPoint(setPointBounds, 0, 0)
 
-        let i = 0, x = 0, y = 0, x1: number, y1: number, toX: number, toY: number, command: number
+        let i = 0, x = 0, y = 0, startX = 0, startY = 0, x1: number, y1: number, toX: number, toY: number, command: number
 
         const len = data.length
 
@@ -43,6 +43,8 @@ export const PathBounds = {
 
             switch (command) {
                 case M: //moveto(x, y)
+                    startX = data[i + 1]
+                    startY = data[i + 2]
                 case L: //lineto(x, y)
                     x = data[i + 1]
                     y = data[i + 2]
@@ -70,6 +72,8 @@ export const PathBounds = {
                     i += 5
                     break
                 case Z: //closepath()
+                    x = startX
+                    y = startY
                     i += 1
                     break
 
