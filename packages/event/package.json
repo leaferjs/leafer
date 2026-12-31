@@ -1,6 +1,7 @@
 {
   "name": "@leafer/event",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/event",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

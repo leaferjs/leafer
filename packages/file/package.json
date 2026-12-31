@@ -1,6 +1,7 @@
 {
   "name": "@leafer/file",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/file",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

@@ -1,6 +1,7 @@
 {
   "name": "@leafer/image-canvaskit",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/image-canvaskit",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

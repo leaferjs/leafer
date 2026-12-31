@@ -1,6 +1,7 @@
 {
   "name": "@leafer/image-worker",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/image-worker",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

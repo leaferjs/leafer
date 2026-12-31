@@ -1,6 +1,7 @@
 {
   "name": "@leafer/math",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/math",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

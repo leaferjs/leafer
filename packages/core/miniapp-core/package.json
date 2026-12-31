@@ -1,6 +1,7 @@
 {
   "name": "@leafer/miniapp-core",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/miniapp-core",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

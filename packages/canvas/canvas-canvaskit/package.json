@@ -1,6 +1,7 @@
 {
   "name": "@leafer/canvas-canvaskit",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/canvas-canvaskit",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

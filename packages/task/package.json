@@ -1,6 +1,7 @@
 {
   "name": "@leafer/task",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/task",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

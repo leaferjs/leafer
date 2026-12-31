@@ -1,3 +1,5 @@
+export * from '@leafer/interface'
+
 export * from '@leafer/canvas'
 export * from '@leafer/image'
 

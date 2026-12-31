@@ -1,6 +1,7 @@
 {
   "name": "@leafer/layout",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/layout",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

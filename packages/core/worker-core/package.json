@@ -1,6 +1,7 @@
 {
   "name": "@leafer/worker-core",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/worker-core",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

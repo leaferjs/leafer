@@ -1,6 +1,7 @@
 {
   "name": "@leafer/canvas-node",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/canvas-node",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

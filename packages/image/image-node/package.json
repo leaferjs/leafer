@@ -1,6 +1,7 @@
 {
   "name": "@leafer/image-node",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer/image-node",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
